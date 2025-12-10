@@ -1,0 +1,19 @@
+body {
+  background-color: rgb(28, 126, 158);
+}
+.title {
+  color: rgb(0, 0, 93);
+}
+.paragraf1 {
+  color: rgb(255, 255, 255);
+}
+.subtitle {
+  color: rgb(246, 165, 242);
+  text-align: left;
+}
+.paragraf2 {
+  color: rgb(255, 234, 0);
+}
+.list {
+  color: rgb(2, 255, 53);
+}
